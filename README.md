@@ -1,16 +1,14 @@
 # agent-guidelines
 
-一份面向 Codex 等编码 Agent 的通用行为准则，重点解决两类问题：不自然的防御性表达，以及把简单开发任务复杂化的工程习惯。
+一份面向 Codex 等编码 Agent 的通用行为准则，旨在改善人机协作、减少防御性表达和过度工程化，让 Agent 专注于实际需求、独立判断与高质量实现。
 
-仓库目前只维护一个可直接使用的 [AGENTS.md](./AGENTS.md)，不依赖 Skills、子 Agent 或额外框架。
+仓库维护一个可直接使用的 [AGENTS.md](./AGENTS.md)，涵盖思维原则、协作方式、交流风格、工程实践及验证交付。
 
 ## 核心理念
 
-- **第一性原理**：从真实需求和判断依据出发，而不是机械执行既定流程。
-- **奥卡姆剃刀**：优先选择满足需求的最简单方案，不引入没有实际价值的复杂度。
-- **非防御性写作**：直接交流，不说教、不自我辩解、不用冗余免责声明填充答案。
-
-具体规则覆盖日常交流、代码修改、验证和交付。尤其不鼓励例行计算 Hash、无条件补写单元测试、为小改动执行全量验证，以及生成冗长的工作报告。
+- **第一性原理**：从真实需求和判断依据出发，选择直接有效的解决路径。
+- **奥卡姆剃刀**：选择满足需求且整体复杂度最低的方案。
+- **非防御性表达**：自然、直接地交流，尊重用户的知识背景和判断力。
 
 ## 使用
 
@@ -23,10 +21,12 @@
 
 ## 维护
 
-通过实际使用中遇到的问题逐步调整规则。优先修改已有条目，避免不断堆叠近义禁令；不引入额外组件，除非它能解决明确存在的问题。
+根据实际协作中的问题和上游指令的变化调整规则。优先完善已有条目，每条规则应具有明确的实际价值，并描述期望的行为，避免堆叠近义禁令或引入不必要的组件。
 
 ## 参考
 
+- [Codex 模型指令](https://github.com/openai/codex/blob/main/codex-rs/models-manager/models.json)
+- [OpenAI Model Spec](https://model-spec.openai.com/)
 - [Codex No-Fluff Prompt](https://github.com/aidenfausto/codex-no-fluff-prompt)
 - [Karpathy Guidelines](https://github.com/nassimna/karpathy-guidelines)
 - [Anthropic Code Simplifier](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier)
